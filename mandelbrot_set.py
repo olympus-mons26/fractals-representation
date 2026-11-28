@@ -1,3 +1,5 @@
+# Graphical representation of the Mandelbrot Set with a white background and vibrant escape-time glow
+
 import matplotlib.pyplot as plt
 import numpy as np
 

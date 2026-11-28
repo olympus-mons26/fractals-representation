@@ -1,3 +1,5 @@
+# Graphical representation of the Barnsley Fern using an Iterated Function System (IFS)
+
 import sys
 import matplotlib.pyplot as plt
 import numpy as np

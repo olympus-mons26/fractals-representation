@@ -1,3 +1,5 @@
+# Graphical representation of the Koch Snowflake using an Iterated Function System (IFS)
+
 import sys
 import matplotlib.pyplot as plt
 import numpy as np
